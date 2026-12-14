@@ -1,0 +1,15 @@
+# Volatile local user data & daily telemetry logs
+Data/app_usage_*.tsv
+Data/activity_snapshot.tsv
+Data/power_events.dat
+Data/recent_projects.tsv
+Data/tasks.tsv
+Data/notes.tsv
+Data/events.tsv
+Data/pomodoro.dat
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+*.log
+*.bak
